@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file. The release bot
 writes each version's section from the commits (Conventional Commits) and the hand-written
 Unreleased section.
 
+## 0.2.3 - 2026-12-07
+
+### Dependencies
+
+- update dependency playwright to v1.65.3
+
 ## 0.2.2 - 2026-11-21
 
 ### Fixed

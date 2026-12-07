@@ -40,8 +40,8 @@ taken from a live site.*
 As the site user:
 
 ```
-mkp add bi_charts-0.2.2.mkp
-mkp enable bi_charts 0.2.2
+mkp add bi_charts-0.2.3.mkp
+mkp enable bi_charts 0.2.3
 ```
 
 The package then provides:
